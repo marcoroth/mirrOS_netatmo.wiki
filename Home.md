@@ -1,4 +1,4 @@
 # Netatmo Tutorials
 
 
-* Modul einrichten: [Link](https://github.com/marcoroth/mirrOS_netatmo/blob/master/assets/tutorial/tutorial.md)
+* Modul einrichten: [Link](https://glancr.de/tutorials/das-netatmo-modul-konfigurieren/)
